@@ -1,4 +1,4 @@
-Multi-rtl is a GNU Radio block that transforms cheap RTL-SDR receivers into multichannel receiver. 
+Multi-rtl is a GNU Radio block that transforms cheap RTL-SDR dongles into multichannel receiver. 
 
 Multi-rtl is the first software solution that:
 * automates synchronization of multiple RTL-SDR receivers,
