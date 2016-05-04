@@ -1,1 +1,0 @@
-Multi-rtl is a GNU Radio block that can be used as a component for GNU Radio applications requiring multichannel receiver. 
